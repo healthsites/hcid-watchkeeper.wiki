@@ -6,6 +6,12 @@ There are different user types, which access the system and as such present thei
 
 ## Normal user
 
+
+
+### 'I manage the HCiD project and share insights with stakeholders'
+
+### Needs
+
 I would like to be presented the healthsite assessments in a clear and understandable fashion. I will look at the dashboard. I will consider the overview and I will look at details on specific assessments. 
 
 I will gain insights from this to make high level as well as low level decisions as well. 
@@ -22,6 +28,11 @@ I will do basic profile management on my profile. I will change my details and u
 
 http://staging.hcid.kartoza.com/profile
 http://staging.hcid.kartoza.com/change_password
+
+### Serve by
+
+
+
 
 ## Data capturer user
 
