@@ -49,6 +49,10 @@ http://staging.hcid.kartoza.com/healthsite_assessment (not yet working)
 
 ## Admin user
 
+### quote - 'I support my team in the field'
+
+![computer_guy](https://cloud.githubusercontent.com/assets/38838/13247666/6ab09434-da23-11e5-9556-96cdf4c47206.jpg)
+
 I will create new users. I will create temporary passwords for existing users, who lost their passwords. I will add new assessment criteria if and when needed. 
 
 http://staging.hcid.kartoza.com/wk-admin/
