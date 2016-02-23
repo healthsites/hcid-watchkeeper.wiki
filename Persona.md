@@ -37,6 +37,10 @@ http://staging.hcid.kartoza.com/change_password
 
 ## Data capturer user
 
+### quote - 'I'm travelling in the field and visiting locations'
+
+![wild-ducks-podcast-technology-in-education-cognitive-computing-in-education](https://cloud.githubusercontent.com/assets/38838/13247583/030ffe1e-da23-11e5-97bd-abf6bf2f158f.jpg)
+
 I may want to perform actions of a normal user. Additionally I will be adding new assessments to our system.
 
 I will navigate to the healthsite assessment link, where I will add new assessments or update existing ones.
