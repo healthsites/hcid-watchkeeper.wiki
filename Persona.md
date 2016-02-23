@@ -56,3 +56,13 @@ http://staging.hcid.kartoza.com/healthsite_assessment (not yet working)
 I will create new users. I will create temporary passwords for existing users, who lost their passwords. I will add new assessment criteria if and when needed. 
 
 http://staging.hcid.kartoza.com/wk-admin/
+
+## Developer
+
+### quote - 'I create and improve the system'
+
+![developer](https://avatars2.githubusercontent.com/u/2319504?v=3&u=ab1ed6b765d551c40a9f4d12220978cff5c312e7&s=140)
+
+### Needs
+
+I would like to have resources, which aid in understanding the system architecture and confident in adding changes quickly.
