@@ -8,7 +8,7 @@ There are different user types, which access the system and as such present thei
 
 ### 'I manage the HCiD project and share insights with stakeholders'
 
-![normal-user](https://cloud.githubusercontent.com/assets/38838/13247434/34a46bf0-da22-11e5-993c-861a57452aa8.png)
+![user1](https://cloud.githubusercontent.com/assets/38838/13248400/b95296ac-da26-11e5-9043-8deddcc8dcf5.jpg)
 
 
 ### Needs
@@ -39,7 +39,7 @@ https://github.com/healthsites/hcid-watchkeeper/issues?q=is%3Aissue+is%3Aopen+la
 
 ### quote - 'I'm travelling in the field and visiting locations'
 
-![wild-ducks-podcast-technology-in-education-cognitive-computing-in-education](https://cloud.githubusercontent.com/assets/38838/13247583/030ffe1e-da23-11e5-97bd-abf6bf2f158f.jpg)
+![data-input](https://cloud.githubusercontent.com/assets/38838/13248406/c09378aa-da26-11e5-967e-e8bf2c9d2828.jpg)
 
 I may want to perform actions of a normal user. Additionally I will be adding new assessments to our system.
 
