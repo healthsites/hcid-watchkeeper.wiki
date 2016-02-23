@@ -6,10 +6,10 @@ There are different user types, which access the system and as such present thei
 
 ## Normal user
 
+### 'I manage the HCiD project and share insights with stakeholders'
+
 ![normal-user](https://cloud.githubusercontent.com/assets/38838/13247434/34a46bf0-da22-11e5-993c-861a57452aa8.png)
 
-
-### 'I manage the HCiD project and share insights with stakeholders'
 
 ### Needs
 
