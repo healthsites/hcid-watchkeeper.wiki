@@ -22,6 +22,10 @@ The instance will have an administrative area where Logo’s strap lines and tem
 
 As a user I want to see which healthsites have implemented the recommended precautions
 
+## Agile approach
+
+It is suggested that we the work Miguel has done on the internal module be used to inform the work being done on the external module. Specifically the adoption of recommendations that have already been confirmed.
+
 ## Test instance
 http://staging.watchkeeper.kartoza.com/
 
