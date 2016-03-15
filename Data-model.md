@@ -3,10 +3,37 @@
 This page defines the recommendations/attributes that will be used to assess a locations status.It is envisaged that there will be a variety of quantitative and qualitative measures. In addition these may need to receive different weightings based on the context of the location. For instance a war zone or a flood plane.
 
 
-## Exiting attributes
-What are the recommendations/attributes that have already been included in the internal application by Miguel?
+## Existing attributes
+Recommendations/attributes that have already been included in the internal application:
 
-Miguel please list here..
+_Following attributes have been included only as test version._
+
+###Assessment's general information
+* date (hcid_assmnt_date)
+* assessor name (hcid_assmnt_name)
+* assessor organisation (hcid_assmnt_org)
+* link (hcid_assmnt_link)
+* is latest (hcid_assmnt_latest)
+* assessment number of the healthsite (hcid_assmnt_number)
+
+###Access control and management
+* number of guards (hcid_accs_numguard)
+* screening area (hcid_accs_screening)
+* security framework participants (hcid_accs_sfp)
+* early warning system (hcid_accs_ews)
+
+###Prevention
+* alternative water supply (hcid_prev_aws)
+* alternative power supply (hcid_prev_aps)
+
+###Considerations during design and construction
+* distance to risk areas (hcid_dc_distrisk)
+* boundary barrier type (hcid_dc_bbarriertype)
+* safe room capacity (hcid_dc_srcap)
+* safe room functionality (hcid_dc_srfnct)
+
+###Overall assessment
+* overall assessment (hcid_assmnt_overall)
 
 ## New attributes
 What are the potential recommendations/attributes that we want to add?
