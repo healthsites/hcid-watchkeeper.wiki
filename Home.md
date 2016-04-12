@@ -5,6 +5,9 @@ https://waffle.io/healthsites/hcid-watchkeeper
 
 ## Overview of scope
 
+http://immap.org/?page_id=120
+https://twitter.com/immap_wk
+
 4. HCID watchkeeper module
 
 4.1 Forked version of watchkeeper
