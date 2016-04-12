@@ -1,5 +1,9 @@
 # Personas
 
+## Problem statement
+
+HCID software was designed to enable HCID adminstrators to map risk to healthsites. Currently HCID administrators are not able to map risk well which means that they are not able to see where the risk lies. How might we develop mapping software so that adminstrators are more successfull in being able to associate risks to locations.
+
 ## Purpose
 
 There are different user types, which access the system and as such present their own use cases.
