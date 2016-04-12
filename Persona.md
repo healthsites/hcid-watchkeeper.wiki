@@ -39,7 +39,7 @@ http://staging.hcid.kartoza.com/change_password
 
 https://github.com/healthsites/hcid-watchkeeper/issues?q=is%3Aissue+is%3Aopen+label%3Abackend-maintenance
 
-## Data capturer user
+## Data capture user
 
 ### quote - 'I'm travelling in the field and visiting locations'
 
