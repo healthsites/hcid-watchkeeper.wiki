@@ -38,6 +38,12 @@ _Following attributes have been included only as test version._
 ## New attributes
 What are the potential recommendations/attributes that we want to add?
 
+1. Does the location of the facility make it vulnerabble to damage?
+1. Is the presence of the facility indicated by visual or physical means?
+1. Are there at least two different ways of reaching the facility?
+1. What is the standoff distance between the out wall and the facility?
+1. Are additional protective measures in place?
+
 
 # Current data model 
 This model has been shared by rene and the team from HCiD
