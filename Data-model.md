@@ -38,32 +38,7 @@ _Following attributes have been included only as test version._
 ## New attributes
 What are the potential recommendations/attributes that we want to add?
 
-# Site considerations
 
-4.4.1 Location
-
-* Does the location of the facility make it vulnerabble to damage?
-* Is the presence of the facility indicated by visual or physical means?
-* Are there at least two different ways of reaching the facility?
-
-4.4.2 Standoff distance
-
-* What is the standoff distance between the out wall and the facility?
-* Are additional protective measures in place?
-
-4.4.3 Facility configuration
-* What is the facility configuration? Clustered or spread out?
-
-4.5 Organization of buildings
-
-* Are critical facilities, such as operating rooms,  positioned towards the centre of the building?
-* Are hazardous units in the form of the parking lot, fuel-storage zone and reception separate from the secured parts of the facility?
-* Where are the non-critical facilities, such as offices located?
-* Where are the critical facilities, such as operating rooms located?
-
-4.6 Access and control of entries
-
-* Are concentric lines of control and protection in place?
 
 
 # Current data model 
