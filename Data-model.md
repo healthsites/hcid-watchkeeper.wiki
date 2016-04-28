@@ -57,6 +57,13 @@ Site considerations
 
 * Are critical facilities, such as operating rooms,  positioned towards the centre of the building?
 * Are hazardous units in the form of the parking lot, fuel-storage zone and reception separate from the secured parts of the facility?
+* Where are the non-critical facilities, such as offices located?
+* Where are the critical facilities, such as operating rooms located?
+
+4.6 Access and control of entries
+
+* Are concentric lines of control and protection in place?
+
 
 # Current data model 
 * This model has been shared by rene and the team from HCiD
