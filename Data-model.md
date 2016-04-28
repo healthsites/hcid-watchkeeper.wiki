@@ -38,7 +38,8 @@ _Following attributes have been included only as test version._
 ## New attributes
 What are the potential recommendations/attributes that we want to add?
 
-Site considerations
+# Site considerations
+
 4.4.1 Location
 
 * Does the location of the facility make it vulnerabble to damage?
