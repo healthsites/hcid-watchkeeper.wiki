@@ -16,28 +16,8 @@ _Following attributes have been included only as test version._
 * is latest (hcid_assmnt_latest)
 * assessment number of the healthsite (hcid_assmnt_number)
 
-###Access control and management
-* number of guards (hcid_accs_numguard)
-* screening area (hcid_accs_screening)
-* security framework participants (hcid_accs_sfp)
-* early warning system (hcid_accs_ews)
-
-###Prevention
-* alternative water supply (hcid_prev_aws)
-* alternative power supply (hcid_prev_aps)
-
-###Considerations during design and construction
-* distance to risk areas (hcid_dc_distrisk)
-* boundary barrier type (hcid_dc_bbarriertype)
-* safe room capacity (hcid_dc_srcap)
-* safe room functionality (hcid_dc_srfnct)
-
-###Overall assessment
-* overall assessment (hcid_assmnt_overall)
-
-## New attributes
-What are the potential recommendations/attributes that we want to add?
-
+###Assessment form
+_To be updated with new data model_
 
 
 
