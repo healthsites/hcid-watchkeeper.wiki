@@ -4,9 +4,7 @@ This page defines the recommendations/attributes that will be used to assess a l
 
 
 ## Existing attributes
-Recommendations/attributes that have already been included in the internal application:
-
-_Following attributes have been included only as test version._
+Recommendations/attributes that are being included in the internal application:
 
 ###Assessment's general information
 * date (hcid_assmnt_date)
