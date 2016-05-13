@@ -49,6 +49,8 @@ I may want to perform actions of a normal user. Additionally I will be adding ne
 
 I will navigate to the healthsite assessment link, where I will add new assessments or update existing ones.
 
+I may edit (fix typos) on my own assessments, not on my colleagues.
+
 http://staging.hcid.kartoza.com/healthsite_assessment (not yet working)
 
 ## Admin user
