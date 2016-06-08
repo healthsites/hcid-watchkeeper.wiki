@@ -3,6 +3,10 @@
 This page defines the recommendations/attributes that will be used to assess a locations status.It is envisaged that there will be a variety of quantitative and qualitative measures. In addition these may need to receive different weightings based on the context of the location. For instance a war zone or a flood plane.
 
 
+## Model
+![hcid-data-model](https://cloud.githubusercontent.com/assets/38838/15887602/041342a4-2d5b-11e6-9971-b4cdc535d141.png)
+
+
 ## Existing attributes
 Recommendations/attributes that are being included in the internal application:
 
