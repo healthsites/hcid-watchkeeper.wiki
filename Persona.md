@@ -21,18 +21,18 @@ I would like to be presented the healthsite assessments in a clear and understan
 
 I will gain insights from this to make high level as well as low level decisions as well. 
 
-http://staging.hcid.kartoza.com
+http://hcid.healthsites.io/
 
 I will review reports of previous assessments and use this in my own reports.
 
-http://staging.hcid.kartoza.com/reports
+http://hcid.healthsites.io/reports
 
 I will expect to receive email communications either on an assessment by assessment basis or in a digest, based on my area of interest.
 
 I will do basic profile management on my profile. I will change my details and update my own password.
 
-http://staging.hcid.kartoza.com/profile
-http://staging.hcid.kartoza.com/change_password
+http://hcid.healthsites.io/profile
+http://hcid.healthsites.io/change_password
 
 ### Serve by
 
@@ -51,7 +51,7 @@ I will navigate to the healthsite assessment link, where I will add new assessme
 
 I may edit (fix typos) on my own assessments, not on my colleagues.
 
-http://staging.hcid.kartoza.com/healthsite_assessment (not yet working)
+http://hcid.healthsites.io/healthsite_assessment (not yet working)
 
 ## Admin user
 
@@ -61,7 +61,7 @@ http://staging.hcid.kartoza.com/healthsite_assessment (not yet working)
 
 I will create new users. I will create temporary passwords for existing users, who lost their passwords. I will add new assessment criteria if and when needed. 
 
-http://staging.hcid.kartoza.com/wk-admin/
+http://hcid.healthsites.io/wk-admin/
 
 ## Developer
 
